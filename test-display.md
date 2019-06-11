@@ -67,3 +67,5 @@ TEST_CASE("Manipulate cursor position", "[cursor]") {
 }
 ```
 </details>
+
+## hardware tests:
